@@ -1,1 +1,1 @@
-build.gradle
+setting.gradle
